@@ -1,0 +1,44 @@
+*{
+  margin: 00;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+
+.hero{
+    height: 100vh;
+    background: url(../imagenes/hero.jpg);
+    background-size: 100% 100%;
+
+    
+
+}
+
+.h1{
+
+    align-items: center;
+    font-family:  sans-serif;
+    background: aliceblue;
+}
+
+.texto{
+
+     align-content: center;
+    font-family: Arial;
+    background:
+}
+
+.boton1{
+    justify-content: center;
+    font-family: Arial;
+    background: rgb(114, 8, 8);
+}
+
+.boton2{
+
+    justify-content: center;
+    font-family: Arial;
+    background: white;
+
+}
+
